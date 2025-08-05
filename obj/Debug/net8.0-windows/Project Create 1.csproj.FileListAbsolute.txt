@@ -1,0 +1,16 @@
+C:\Users\rcornell\source\repos\Project Create 1\obj\Debug\net8.0-windows\Project_Create_1.Form1.resources
+C:\Users\rcornell\source\repos\Project Create 1\obj\Debug\net8.0-windows\Project Create 1.csproj.GenerateResource.cache
+C:\Users\rcornell\source\repos\Project Create 1\obj\Debug\net8.0-windows\Project Create 1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\rcornell\source\repos\Project Create 1\obj\Debug\net8.0-windows\Project Create 1.AssemblyInfoInputs.cache
+C:\Users\rcornell\source\repos\Project Create 1\obj\Debug\net8.0-windows\Project Create 1.AssemblyInfo.cs
+C:\Users\rcornell\source\repos\Project Create 1\obj\Debug\net8.0-windows\Project Create 1.csproj.CoreCompileInputs.cache
+C:\Users\rcornell\source\repos\Project Create 1\bin\Debug\net8.0-windows\Project Create 1.exe
+C:\Users\rcornell\source\repos\Project Create 1\bin\Debug\net8.0-windows\Project Create 1.deps.json
+C:\Users\rcornell\source\repos\Project Create 1\bin\Debug\net8.0-windows\Project Create 1.runtimeconfig.json
+C:\Users\rcornell\source\repos\Project Create 1\bin\Debug\net8.0-windows\Project Create 1.dll
+C:\Users\rcornell\source\repos\Project Create 1\bin\Debug\net8.0-windows\Project Create 1.pdb
+C:\Users\rcornell\source\repos\Project Create 1\obj\Debug\net8.0-windows\Project Create 1.dll
+C:\Users\rcornell\source\repos\Project Create 1\obj\Debug\net8.0-windows\refint\Project Create 1.dll
+C:\Users\rcornell\source\repos\Project Create 1\obj\Debug\net8.0-windows\Project Create 1.pdb
+C:\Users\rcornell\source\repos\Project Create 1\obj\Debug\net8.0-windows\Project Create 1.genruntimeconfig.cache
+C:\Users\rcornell\source\repos\Project Create 1\obj\Debug\net8.0-windows\ref\Project Create 1.dll
